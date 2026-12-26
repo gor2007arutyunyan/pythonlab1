@@ -54,5 +54,5 @@ ruff check .
 
 ## Запуски GitHub Actions из одного PR
 
-- Запуск с ошибкой: ВСТАВИТЬ_ССЫЛКУ
-- Запуск после исправления: ВСТАВИТЬ_ССЫЛКУ
+- Запуск с ошибкой: https://github.com/gor2007arutyunyan/pythonlab1/actions/runs/51906322154/job/160481138562?pr=1
+- Запуск после исправления: https://github.com/gor2007arutyunyan/pythonlab1/actions/runs/51906793571/job/160482626808?pr=1
