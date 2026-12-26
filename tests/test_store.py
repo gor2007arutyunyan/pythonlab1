@@ -18,3 +18,4 @@ def test_id_stays_used_after_cancel():
     with pytest.raises(StoreError) as error:
         store.reserve("r1", "A", 1)
     assert error.value.code == "duplicate_id"
+    import sys
